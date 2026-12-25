@@ -1,0 +1,13 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+  "python": "3.14.7",
+  "libraries": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "ipykernel": "7.4.0",
+    "nbconvert": "7.18.0",
+    "pytest": "9.2.0"
+  }
+}

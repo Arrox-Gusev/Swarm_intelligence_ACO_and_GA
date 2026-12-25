@@ -1,0 +1,927 @@
+{
+  "manifest": {
+    "series": "final",
+    "method": "aco_lookahead",
+    "config": {
+      "colony_size": 40,
+      "alpha": 1.0,
+      "beta": 2.0,
+      "rho": 0.2,
+      "lookahead": 2.0
+    },
+    "seed": 1012,
+    "max_evals": 2400,
+    "instance_sha256": "251a267205bbc2a8afcbc5042d0b0976ecfdf7f71f0372e8aaf3f37201efa601",
+    "implementation": "cd2445f2a785b7c70a3a51d5c874d6432264989993256b74559bf5ce221b8d20"
+  },
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+    "python": "3.14.7",
+    "numpy": "2.5.5"
+  },
+  "result": {
+    "best_plan": [
+      [
+        14,
+        8,
+        95,
+        107,
+        110,
+        112
+      ],
+      [
+        9,
+        29,
+        75,
+        103
+      ],
+      [
+        60,
+        55,
+        16,
+        99,
+        113
+      ],
+      [
+        39,
+        32,
+        47,
+        96
+      ],
+      [
+        61,
+        51,
+        24,
+        92,
+        111,
+        108
+      ],
+      [
+        12,
+        79,
+        36,
+        97,
+        109
+      ],
+      [
+        88,
+        0,
+        52,
+        83
+      ],
+      [
+        1,
+        40,
+        85,
+        98
+      ],
+      [
+        25,
+        15,
+        67
+      ],
+      [
+        6,
+        70,
+        33
+      ],
+      [
+        18,
+        56,
+        58,
+        94
+      ],
+      [
+        2,
+        41,
+        68
+      ],
+      [
+        44,
+        19,
+        42
+      ],
+      [
+        34,
+        26,
+        71,
+        89
+      ],
+      [
+        30,
+        57,
+        49,
+        84
+      ],
+      [
+        45,
+        54,
+        31,
+        90
+      ],
+      [
+        17,
+        37,
+        62,
+        106
+      ],
+      [
+        63,
+        13,
+        76,
+        80
+      ],
+      [
+        50,
+        28,
+        22
+      ],
+      [
+        48,
+        20,
+        38
+      ],
+      [
+        3,
+        59,
+        72,
+        101
+      ],
+      [
+        86,
+        27,
+        43,
+        100,
+        78
+      ],
+      [
+        10,
+        35,
+        69
+      ],
+      [
+        11,
+        23,
+        77
+      ],
+      [
+        5,
+        73,
+        81,
+        82,
+        102
+      ],
+      [
+        46,
+        53,
+        64,
+        66,
+        104
+      ],
+      [
+        21,
+        91,
+        7,
+        105
+      ],
+      [
+        4,
+        87,
+        74,
+        65
+      ],
+      [
+        93
+      ]
+    ],
+    "B": 29,
+    "D": 1008,
+    "fe": 2400,
+    "seconds": 9.92568610003218,
+    "improvements": [
+      {
+        "fe": 1,
+        "B": 29,
+        "D": 5990
+      },
+      {
+        "fe": 2,
+        "B": 29,
+        "D": 4006
+      },
+      {
+        "fe": 4,
+        "B": 29,
+        "D": 3506
+      },
+      {
+        "fe": 7,
+        "B": 29,
+        "D": 2713
+      },
+      {
+        "fe": 18,
+        "B": 29,
+        "D": 1913
+      },
+      {
+        "fe": 45,
+        "B": 29,
+        "D": 1858
+      },
+      {
+        "fe": 185,
+        "B": 29,
+        "D": 1587
+      },
+      {
+        "fe": 682,
+        "B": 29,
+        "D": 1561
+      },
+      {
+        "fe": 949,
+        "B": 29,
+        "D": 1381
+      },
+      {
+        "fe": 1369,
+        "B": 29,
+        "D": 1277
+      },
+      {
+        "fe": 2021,
+        "B": 29,
+        "D": 1125
+      },
+      {
+        "fe": 2215,
+        "B": 29,
+        "D": 1008
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "fe": 40,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1913,
+        "mean_B": 29.0,
+        "seconds": 0.1630515999859199,
+        "diversity": null
+      },
+      {
+        "step": 2,
+        "fe": 80,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1858,
+        "mean_B": 29.0,
+        "seconds": 0.3332552999490872,
+        "diversity": null
+      },
+      {
+        "step": 3,
+        "fe": 120,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1858,
+        "mean_B": 29.0,
+        "seconds": 0.49264720000792295,
+        "diversity": null
+      },
+      {
+        "step": 4,
+        "fe": 160,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1858,
+        "mean_B": 29.0,
+        "seconds": 0.6520366999320686,
+        "diversity": null
+      },
+      {
+        "step": 5,
+        "fe": 200,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1587,
+        "mean_B": 29.0,
+        "seconds": 0.8132198000093922,
+        "diversity": null
+      },
+      {
+        "step": 6,
+        "fe": 240,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1587,
+        "mean_B": 29.0,
+        "seconds": 0.987431799992919,
+        "diversity": null
+      },
+      {
+        "step": 7,
+        "fe": 280,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1587,
+        "mean_B": 29.0,
+        "seconds": 1.1514418999431655,
+        "diversity": null
+      },
+      {
+        "step": 8,
+        "fe": 320,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1587,
+        "mean_B": 29.0,
+        "seconds": 1.3094529999652877,
+        "diversity": null
+      },
+      {
+        "step": 9,
+        "fe": 360,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1587,
+        "mean_B": 29.0,
+        "seconds": 1.4737568999407813,
+        "diversity": null
+      },
+      {
+        "step": 10,
+        "fe": 400,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1587,
+        "mean_B": 29.0,
+        "seconds": 1.6364657999947667,
+        "diversity": null
+      },
+      {
+        "step": 11,
+        "fe": 440,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1587,
+        "mean_B": 29.0,
+        "seconds": 1.8070494999410585,
+        "diversity": null
+      },
+      {
+        "step": 12,
+        "fe": 480,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1587,
+        "mean_B": 29.0,
+        "seconds": 1.9721197999315336,
+        "diversity": null
+      },
+      {
+        "step": 13,
+        "fe": 520,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1587,
+        "mean_B": 29.0,
+        "seconds": 2.13494829996489,
+        "diversity": null
+      },
+      {
+        "step": 14,
+        "fe": 560,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1587,
+        "mean_B": 29.0,
+        "seconds": 2.2959719999926165,
+        "diversity": null
+      },
+      {
+        "step": 15,
+        "fe": 600,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1587,
+        "mean_B": 29.0,
+        "seconds": 2.4528744999552146,
+        "diversity": null
+      },
+      {
+        "step": 16,
+        "fe": 640,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1587,
+        "mean_B": 29.0,
+        "seconds": 2.6195479999296367,
+        "diversity": null
+      },
+      {
+        "step": 17,
+        "fe": 680,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1587,
+        "mean_B": 29.0,
+        "seconds": 2.7783009000122547,
+        "diversity": null
+      },
+      {
+        "step": 18,
+        "fe": 720,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1561,
+        "mean_B": 29.0,
+        "seconds": 2.936103699961677,
+        "diversity": null
+      },
+      {
+        "step": 19,
+        "fe": 760,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1561,
+        "mean_B": 29.0,
+        "seconds": 3.1064197999658063,
+        "diversity": null
+      },
+      {
+        "step": 20,
+        "fe": 800,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1561,
+        "mean_B": 29.0,
+        "seconds": 3.2783752999966964,
+        "diversity": null
+      },
+      {
+        "step": 21,
+        "fe": 840,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1561,
+        "mean_B": 29.0,
+        "seconds": 3.443610499962233,
+        "diversity": null
+      },
+      {
+        "step": 22,
+        "fe": 880,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1561,
+        "mean_B": 29.0,
+        "seconds": 3.611988399992697,
+        "diversity": null
+      },
+      {
+        "step": 23,
+        "fe": 920,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1561,
+        "mean_B": 29.0,
+        "seconds": 3.779655999969691,
+        "diversity": null
+      },
+      {
+        "step": 24,
+        "fe": 960,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1381,
+        "mean_B": 29.0,
+        "seconds": 3.949584199930541,
+        "diversity": null
+      },
+      {
+        "step": 25,
+        "fe": 1000,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1381,
+        "mean_B": 29.0,
+        "seconds": 4.114886199939065,
+        "diversity": null
+      },
+      {
+        "step": 26,
+        "fe": 1040,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1381,
+        "mean_B": 29.0,
+        "seconds": 4.280964299920015,
+        "diversity": null
+      },
+      {
+        "step": 27,
+        "fe": 1080,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1381,
+        "mean_B": 29.0,
+        "seconds": 4.443843199987896,
+        "diversity": null
+      },
+      {
+        "step": 28,
+        "fe": 1120,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1381,
+        "mean_B": 29.0,
+        "seconds": 4.60608079994563,
+        "diversity": null
+      },
+      {
+        "step": 29,
+        "fe": 1160,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1381,
+        "mean_B": 29.0,
+        "seconds": 4.773576200008392,
+        "diversity": null
+      },
+      {
+        "step": 30,
+        "fe": 1200,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1381,
+        "mean_B": 29.0,
+        "seconds": 4.934954799944535,
+        "diversity": null
+      },
+      {
+        "step": 31,
+        "fe": 1240,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1381,
+        "mean_B": 29.0,
+        "seconds": 5.102645799983293,
+        "diversity": null
+      },
+      {
+        "step": 32,
+        "fe": 1280,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1381,
+        "mean_B": 29.0,
+        "seconds": 5.269831600016914,
+        "diversity": null
+      },
+      {
+        "step": 33,
+        "fe": 1320,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1381,
+        "mean_B": 29.0,
+        "seconds": 5.43516140000429,
+        "diversity": null
+      },
+      {
+        "step": 34,
+        "fe": 1360,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1381,
+        "mean_B": 29.0,
+        "seconds": 5.598874100018293,
+        "diversity": null
+      },
+      {
+        "step": 35,
+        "fe": 1400,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1277,
+        "mean_B": 29.0,
+        "seconds": 5.764592699939385,
+        "diversity": null
+      },
+      {
+        "step": 36,
+        "fe": 1440,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1277,
+        "mean_B": 29.0,
+        "seconds": 5.918110899976455,
+        "diversity": null
+      },
+      {
+        "step": 37,
+        "fe": 1480,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1277,
+        "mean_B": 29.0,
+        "seconds": 6.079689799924381,
+        "diversity": null
+      },
+      {
+        "step": 38,
+        "fe": 1520,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1277,
+        "mean_B": 29.0,
+        "seconds": 6.2108879999723285,
+        "diversity": null
+      },
+      {
+        "step": 39,
+        "fe": 1560,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1277,
+        "mean_B": 29.0,
+        "seconds": 6.342793999938294,
+        "diversity": null
+      },
+      {
+        "step": 40,
+        "fe": 1600,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1277,
+        "mean_B": 29.0,
+        "seconds": 6.506205999990925,
+        "diversity": null
+      },
+      {
+        "step": 41,
+        "fe": 1640,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1277,
+        "mean_B": 29.0,
+        "seconds": 6.675916999927722,
+        "diversity": null
+      },
+      {
+        "step": 42,
+        "fe": 1680,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1277,
+        "mean_B": 29.0,
+        "seconds": 6.844055699999444,
+        "diversity": null
+      },
+      {
+        "step": 43,
+        "fe": 1720,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1277,
+        "mean_B": 29.0,
+        "seconds": 7.009709700010717,
+        "diversity": null
+      },
+      {
+        "step": 44,
+        "fe": 1760,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1277,
+        "mean_B": 29.0,
+        "seconds": 7.16519710002467,
+        "diversity": null
+      },
+      {
+        "step": 45,
+        "fe": 1800,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1277,
+        "mean_B": 29.0,
+        "seconds": 7.330296000000089,
+        "diversity": null
+      },
+      {
+        "step": 46,
+        "fe": 1840,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1277,
+        "mean_B": 29.0,
+        "seconds": 7.505188499926589,
+        "diversity": null
+      },
+      {
+        "step": 47,
+        "fe": 1880,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1277,
+        "mean_B": 29.0,
+        "seconds": 7.6755671999417245,
+        "diversity": null
+      },
+      {
+        "step": 48,
+        "fe": 1920,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1277,
+        "mean_B": 29.0,
+        "seconds": 7.839539399952628,
+        "diversity": null
+      },
+      {
+        "step": 49,
+        "fe": 1960,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1277,
+        "mean_B": 29.0,
+        "seconds": 8.015342099941336,
+        "diversity": null
+      },
+      {
+        "step": 50,
+        "fe": 2000,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1277,
+        "mean_B": 29.0,
+        "seconds": 8.19573049992323,
+        "diversity": null
+      },
+      {
+        "step": 51,
+        "fe": 2040,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1125,
+        "mean_B": 29.0,
+        "seconds": 8.361209900001995,
+        "diversity": null
+      },
+      {
+        "step": 52,
+        "fe": 2080,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1125,
+        "mean_B": 29.0,
+        "seconds": 8.526482700021006,
+        "diversity": null
+      },
+      {
+        "step": 53,
+        "fe": 2120,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1125,
+        "mean_B": 29.0,
+        "seconds": 8.688467899919488,
+        "diversity": null
+      },
+      {
+        "step": 54,
+        "fe": 2160,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1125,
+        "mean_B": 29.0,
+        "seconds": 8.848488799994811,
+        "diversity": null
+      },
+      {
+        "step": 55,
+        "fe": 2200,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1125,
+        "mean_B": 29.0,
+        "seconds": 9.0417856000131,
+        "diversity": null
+      },
+      {
+        "step": 56,
+        "fe": 2240,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1008,
+        "mean_B": 29.0,
+        "seconds": 9.206246300018393,
+        "diversity": null
+      },
+      {
+        "step": 57,
+        "fe": 2280,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1008,
+        "mean_B": 29.0,
+        "seconds": 9.405142599949613,
+        "diversity": null
+      },
+      {
+        "step": 58,
+        "fe": 2320,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1008,
+        "mean_B": 29.0,
+        "seconds": 9.603454499971122,
+        "diversity": null
+      },
+      {
+        "step": 59,
+        "fe": 2360,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1008,
+        "mean_B": 29.0,
+        "seconds": 9.762622299953364,
+        "diversity": null
+      },
+      {
+        "step": 60,
+        "fe": 2400,
+        "candidates": 40,
+        "partial": false,
+        "gbest": 29,
+        "D": 1008,
+        "mean_B": 29.0,
+        "seconds": 9.925674399943091,
+        "diversity": null
+      }
+    ]
+  }
+}
